@@ -302,6 +302,7 @@ export default function LandingPage() {
       <div className="hidden lg:flex items-center gap-10">
 
         <button
+          aria-label="Toggle theme"
           className="p-2 rounded-lg hover:bg-gray-100 transition"
         >
           <Moon className="w-6 h-6 text-gray-600" />
@@ -359,11 +360,12 @@ export default function LandingPage() {
       {/* Mobile Buttons */}
       <div className="flex lg:hidden items-center gap-2">
 
-        <button className="p-2">
+        <button aria-label="Toggle theme" className="p-2">
           <Moon className="w-5 h-5 text-gray-600" />
         </button>
 
         <button
+          aria-label="Toggle mobile menu"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className="p-2 border border-gray-200 rounded-lg"
         >
